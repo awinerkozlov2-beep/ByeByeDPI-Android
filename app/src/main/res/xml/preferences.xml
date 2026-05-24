@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory android:title="VPN">
+
+        <EditTextPreference
+            android:key="dns_server"
+            android:title="@string/dns_server"
+            android:defaultValue="8.8.8.8"
+            android:inputType="textUri" />
+
+        <EditTextPreference
+            android:key="port"
+            android:title="@string/port"
+            android:defaultValue="443"
+            android:inputType="number" />
+
+        <ListPreference
+            android:key="mode"
+            android:title="@string/mode"
+            android:entries="@array/mode_entries"
+            android:entryValues="@array/mode_values"
+            android:defaultValue="auto"
+            android:summary="@string/mode_desc" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Обход DPI">
+
+        <EditTextPreference
+            android:key="blacklist"
+            android:title="@string/blacklist"
+            android:summary="@string/blacklist_desc"
+            android:defaultValue="" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Дополнительно">
+
+        <SwitchPreferenceCompat
+            android:key="auto_start"
+            android:title="@string/auto_start"
+            android:defaultValue="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Инфо">
+        <Preference
+            android:title="@string/about"
+            android:summary="@string/about_text"
+            android:selectable="false" />
+    </PreferenceCategory>
+
+</PreferenceScreen>

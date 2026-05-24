@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ByeByeDPI</string>
+    <string name="vpn_permission_denied">VPN permission denied</string>
+    <string name="starting">Starting…</string>
+    <string name="stopping">Stopping…</string>
+    <string name="started">Running</string>
+    <string name="stopped">Stopped</string>
+    <string name="connected">Connected</string>
+    <string name="disconnected">Disconnected</string>
+    <string name="notification_channel_name">VPN Status</string>
+    <string name="notification_channel_desc">Shows VPN connection status</string>
+    <string name="notification_title">ByeByeDPI</string>
+    <string name="notification_text">DPI circumvention active</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="settings">Settings</string>
+    <string name="auto_start">Auto-start on boot</string>
+    <string name="about">About</string>
+    <string name="about_text">ByeByeDPI Android\nVersion 1.0.0\n\nDPI circumvention tool for Android.\nBased on GoodbyeDPI / ByeByeDPI approach.</string>
+    <string name="blacklist">Domain blacklist</string>
+    <string name="blacklist_desc">One domain per line. Matching domains will be processed with DPI bypass.</string>
+    <string name="blacklist_hint">example.com\nblocked-site.ru\ndpi-check.example</string>
+    <string name="save">Save</string>
+    <string name="saved">Saved</string>
+    <string name="dns_server">DNS server</string>
+    <string name="dns_custom">Custom DNS</string>
+    <string name="port">Port</string>
+    <string name="mode">Mode</string>
+    <string name="mode_auto">Auto</string>
+    <string name="mode_1">Mode 1 (default)</string>
+    <string name="mode_2">Mode 2 (aggressive)</string>
+    <string name="mode_3">Mode 3 (fragmentation)</string>
+    <string name="mode_4">Mode 4 (combined)</string>
+    <string name="mode_5">Mode 5 (max)</string>
+    <string name="mode_desc">Select DPI bypass mode. Higher modes are more aggressive but may cause issues with some sites.</string>
+</resources>

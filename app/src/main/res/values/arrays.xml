@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="mode_entries">
+        <item>@string/mode_auto</item>
+        <item>@string/mode_1</item>
+        <item>@string/mode_2</item>
+        <item>@string/mode_3</item>
+        <item>@string/mode_4</item>
+        <item>@string/mode_5</item>
+    </string-array>
+    <string-array name="mode_values">
+        <item>auto</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+    </string-array>
+</resources>

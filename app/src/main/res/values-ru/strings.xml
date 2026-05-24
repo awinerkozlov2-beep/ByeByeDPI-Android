@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ByeByeDPI</string>
+    <string name="start">Пуск</string>
+    <string name="stop">Стоп</string>
+    <string name="settings">Настройки</string>
+    <string name="auto_start">Автозапуск</string>
+    <string name="about">О программе</string>
+    <string name="about_text">ByeByeDPI Android\nВерсия 1.0.0\n\nИнструмент обхода DPI для Android.\nОснован на подходе GoodbyeDPI / ByeByeDPI.</string>
+    <string name="blacklist">Чёрный список доменов</string>
+    <string name="blacklist_desc">Один домен на строку. Совпадающие домены будут обходить DPI.</string>
+    <string name="blacklist_hint">example.com\nblocked-site.ru\ndpi-check.example</string>
+    <string name="save">Сохранить</string>
+    <string name="saved">Сохранено</string>
+    <string name="dns_server">DNS сервер</string>
+    <string name="dns_custom">Свой DNS</string>
+    <string name="port">Порт</string>
+    <string name="mode">Режим</string>
+    <string name="mode_auto">Авто</string>
+    <string name="mode_1">Режим 1 (стандарт)</string>
+    <string name="mode_2">Режим 2 (агрессивный)</string>
+    <string name="mode_3">Режим 3 (фрагментация)</string>
+    <string name="mode_4">Режим 4 (комбинированный)</string>
+    <string name="mode_5">Режим 5 (макс)</string>
+    <string name="mode_desc">Выберите режим обхода DPI. Более высокие режимы агрессивнее, но могут вызывать проблемы.</string>
+    <string name="notification_title">ByeByeDPI</string>
+    <string name="notification_text">Обход DPI активен</string>
+</resources>
